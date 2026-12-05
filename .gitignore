@@ -32,3 +32,5 @@ slides/*.html
 _freeze
 *.html
 *_files
+
+**/*.quarto_ipynb
