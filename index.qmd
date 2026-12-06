@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome
 
 Test of **bold** and *italic* text.
 
@@ -17,13 +17,13 @@ Test of **bold** and *italic* text.
 [Button](link/to/nowhere){.btn .btn-primary role="button"}
 [Button](link/to/nowhere){.btn .btn-secondary role="button"}
 
-# Test scss rules
+## Test scss rules
 
 ::: slide-deck
 Slide deck style
 :::
 
-## Test scss defaults
+### Test scss defaults
 
 ```{mermaid}
 %%| fig-cap: "Simple mermaid diagram"
