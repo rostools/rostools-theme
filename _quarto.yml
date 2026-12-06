@@ -1,5 +1,5 @@
 project:
-  type: r3-theme
+  type: rostools-theme
   # pre-render: quarto render slides/*.qmd
   # resources:
   #   - slides/*.html
@@ -23,9 +23,5 @@ book:
         href: "https://guides.rostools.org/conduct.html"
 
 format:
-  r3-theme-html: default
+  rostools-theme-html: default
 
-editor:
-  markdown:
-    wrap: 72
-    canonical: true
