@@ -21,6 +21,18 @@ releases we've made so far, along with what was changed within each release.
 Commits from bots, like `dependabot` or `pre-commit-ci`, are not included in the
 changelog.
 
+## [1.8.0](https://github.com/rostools/rostools-theme/compare/1.7.0..1.8.0) - 2026-12-06
+
+### ✨ Features
+
+- Include `cover-image` with `logo.svg` as default
+  ([cbbcb8d](https://github.com/rostools/rostools-theme/commit/cbbcb8d67d1634a50b74ec56c4dc3489ad644c19))
+
+### 👩‍💻 Miscellaneous
+
+- Fix CHANGELOG indentation
+  ([6575215](https://github.com/rostools/rostools-theme/commit/65752150c6697aa61734a1a77ba894e948fca2e3))
+
 ## [1.7.0](https://github.com/rostools/rostools-theme/compare/1.6.0..1.7.0) - 2026-12-06
 
 ### ✨ Features
