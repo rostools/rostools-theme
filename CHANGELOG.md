@@ -99,7 +99,7 @@
 - :recycle: change search from icon to textbox (#46)
 - :recycle: instructor -> teacher (#42)
 - :recycle: don't put code appendix in callout block
-- ♻️  move wip`text_snippet` to config `body-header` (#27)
+- ♻️ move wip`text_snippet` to config `body-header` (#27)
 - :recycle: move schedule into Markdown format
 - :recycle: make soft link of `_extensions` in `slides` to build slides there
 - remove this code, isn't needed anymore

@@ -35,4 +35,3 @@ build-website:
 # Preview the website with automatic reload on changes
 preview-website:
   quarto preview
-
