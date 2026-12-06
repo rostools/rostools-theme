@@ -36,6 +36,8 @@ contributes:
       execute: project
 
     book:
+      cover-image: "logo.svg"
+      cover-image-alt: "Two origami hats, one blue and one orange."
       navbar:
         logo: "favicon.ico"
         logo-alt: "Logo of two origami hats, one blue and one orange."
